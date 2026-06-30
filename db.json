@@ -1,0 +1,22 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "usuario": "admin",
+      "password": "1234",
+      "rol": "Administrador"
+    },
+    {
+      "id": 2,
+      "usuario": "juan",
+      "password": "abcd",
+      "rol": "Usuario"
+    },
+    {
+      "id": 3,
+      "usuario": "maria",
+      "password": "5678",
+      "rol": "Usuario"
+    }
+  ]
+}
